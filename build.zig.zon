@@ -1,0 +1,13 @@
+.{
+    .name = .usockets_zig,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.15.1",
+    .paths = .{""},
+    .fingerprint = 0x32d13ae557de7a1b,
+    .dependencies = .{
+        .usockets = .{
+            .url = "git+https://github.com/uNetworking/uSockets#ba0db0b1cfe8f4b170f4030470405b1249837f67",
+            .hash = "N-V-__8AAN0GBgA6nIyT_nWEmomC9MFXUQdaTHqj--NFnrNq",
+        },
+    },
+}
