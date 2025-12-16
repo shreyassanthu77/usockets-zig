@@ -16,6 +16,7 @@ pub fn build(b: *std.Build) void {
         .language = .c,
         .flags = &.{
             "-std=c11",
+            "-DLIBUS_NO_SSL",
         },
         .files = &.{
             "bsd.c",
